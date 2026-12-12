@@ -644,6 +644,11 @@ const render=()=>{
   if(lb.classList.contains('on'))paint(mi,pi,true);
 };
 
+/* ===== Netteté : une photo n'est jamais affichée plus grande que sa définition (écrans Retina compris) ===== */
+const capImg=im=>{if(!im.naturalWidth)return;const d=Math.min(window.devicePixelRatio||1,2),w=im.naturalWidth/d,h=im.naturalHeight/d;
+  im.style.maxWidth=`min(100%, ${Math.round(w)}px)`;im.style.maxHeight=`min(100%, ${Math.round(h)}px)`;
+  const hero=im.closest('.pc-hero');if(hero)hero.style.height=`min(78svh, 860px, ${Math.round(h)}px)`};
+document.addEventListener('load',e=>{const t=e.target;if(t&&t.matches&&t.matches('.pc-hero img,#lbImg'))capImg(t)},true);
 /* ===== Page modèle ===== */
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const renderPiece=slug=>{const i=bySlug[slug],w=works[i],N=works.length,pv=works[(i-1+N)%N],nx=works[(i+1)%N],fr=L==='fr';
