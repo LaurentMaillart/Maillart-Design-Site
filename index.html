@@ -404,11 +404,20 @@ form{display:grid;gap:26px}
 .venues dd{margin:0;font:300 22px/1.35 var(--serif)}
 @media(max-width:860px){.ct{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 </style>
+<style>
+.ct-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(30px,5vw,80px);align-items:end}
+.ct-img{margin:0;width:min(440px,36vw);background:#000}
+.ct-img img{display:block;width:100%;max-width:588px;height:auto}
+@media(max-width:760px){.ct-head{grid-template-columns:1fr}.ct-img{width:100%;max-width:588px}}
+</style>
 <section class="view" id="v-contact">
-  <div class="wrap phead">
+  <div class="wrap phead ct-head">
+    <div>
     <p class="label rv" data-t="cLabel">Commission a piece</p>
     <h1><span class="mask"><span>Contact</span></span><span class="mask"><span><em data-t="ch2">&amp; prices</em></span></span></h1>
     <div class="sub rv"><p data-t="cSub"></p></div>
+    </div>
+    <figure class="ct-img clip"><img src="rr02.jpg" width="588" height="724" alt="Maillart Automotive Art"></figure>
   </div>
   <div class="wrap ct">
     <div>
