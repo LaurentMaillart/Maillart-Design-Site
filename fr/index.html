@@ -160,7 +160,7 @@ body.menu #menu .pv{opacity:1}
 <section class="view on" id="v-home">
   <div class="hero">
     <div class="txt">
-      <h1><span class="mask in"><span data-t="h1a">L’œuvre née</span></span><span class="mask in"><span><em data-t="h1b">de votre passion.</em></span></span></h1>
+      <h1><span class="mask in"><span data-t="h1a">Une œuvre née</span></span><span class="mask in"><span><em data-t="h1b">de votre passion.</em></span></span></h1>
       <p class="tag rv" data-t="tagline">Sculpture automobile sur mesure, coulée en résine pleine et finie à la main.</p>
       <div class="ctas rv"><a class="btn p" href="/fr/gallery/" data-go="gallery" data-t="ctaGallery">Entrer dans la galerie <b>→</b></a><a class="btn s" href="/fr/contact/" data-go="contact" data-t="navCommission">Commande</a></div>
     </div>
@@ -208,7 +208,7 @@ body.menu #menu .pv{opacity:1}
 .marq-l{text-align:center;margin:0 0 18px}
 </style>
   <p class="label marq-l rv" data-t="onView">À découvrir chez</p>
-  <div class="marq"><div id="marq"><span>DStyle</span><i>●</i><span>Porsche Brussels</span><i>●</i><span>Porsche Louvain-la-Neuve</span><i>●</i><span>Store 55</span><i>●</i><span>August Porsche Addiction</span><i>●</i><span>Automotive Art Gallery</span><i>●</i><span>Galerie 28, Reims</span><i>●</i><span>My Pilot Collection</span><i>●</i><span>Galerie 7Art</span><i>●</i><span>DStyle</span><i>●</i><span>Porsche Brussels</span><i>●</i><span>Porsche Louvain-la-Neuve</span><i>●</i><span>Store 55</span><i>●</i><span>August Porsche Addiction</span><i>●</i><span>Automotive Art Gallery</span><i>●</i><span>Galerie 28, Reims</span><i>●</i><span>My Pilot Collection</span><i>●</i><span>Galerie 7Art</span><i>●</i></div></div>
+  <div class="marq"><div id="marq"><span>DStyle</span><i>●</i><span>Porsche Brussels</span><i>●</i><span>Porsche Louvain-la-Neuve</span><i>●</i><span>McLaren Brussels</span><i>●</i><span>Aston Martin Brussels</span><i>●</i><span>Store 55</span><i>●</i><span>August Porsche Addiction</span><i>●</i><span>Automotive Art Gallery</span><i>●</i><span>Aston Martin Luxembourg</span><i>●</i><span>Galerie 28, Reims</span><i>●</i><span>Artaetas, Lille</span><i>●</i><span>My Pilot Collection, Paris</span><i>●</i><span>Galerie 7Art</span><i>●</i><span>DStyle</span><i>●</i><span>Porsche Brussels</span><i>●</i><span>Porsche Louvain-la-Neuve</span><i>●</i><span>McLaren Brussels</span><i>●</i><span>Aston Martin Brussels</span><i>●</i><span>Store 55</span><i>●</i><span>August Porsche Addiction</span><i>●</i><span>Automotive Art Gallery</span><i>●</i><span>Aston Martin Luxembourg</span><i>●</i><span>Galerie 28, Reims</span><i>●</i><span>Artaetas, Lille</span><i>●</i><span>My Pilot Collection, Paris</span><i>●</i><span>Galerie 7Art</span><i>●</i></div></div>
 
 <style>
 .teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:center;padding-block:clamp(90px,13vw,180px)}
@@ -408,6 +408,13 @@ form{display:grid;gap:26px}
 .venues dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 30px}
 .venues dt{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding-top:4px}
 .venues dd{margin:0;font:300 22px/1.35 var(--serif)}
+.venues dd a{color:inherit;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s}
+.venues dd a:hover,.venues dd a:focus-visible{background-size:100% 1px}
+.venues dd .sep{display:none}
+.venues dd a{display:table;margin-bottom:6px}
+.venues dd a::after{content:'↗';font-size:.62em;color:var(--mute);margin-left:.45em;vertical-align:.35em;transition:color .3s}
+.venues dd a:hover::after{color:var(--ink)}
+.venues dt{padding-top:7px}
 @media(max-width:860px){.ct{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 </style>
 <style>
@@ -448,7 +455,7 @@ form{display:grid;gap:26px}
       <div class="venues">
         <p class="label rv" data-t="vLabel">Les voir en vrai</p>
         <h2 class="rv" data-t="vH">Galeries &amp; showrooms</h2>
-        <dl id="venues" class="rv"><dt>Belgique</dt><dd>DStyle · Porsche Brussels · Porsche Louvain-la-Neuve · Store 55 · August Porsche Addiction</dd><dt>Luxembourg</dt><dd>Automotive Art Gallery</dd><dt>France</dt><dd>Galerie 28, Reims · My Pilot Collection</dd><dt>Dubaï</dt><dd>Galerie 7Art</dd></dl>
+        <dl id="venues" class="rv"><dt>Belgique</dt><dd><a href="https://www.dstyle.be" target="_blank" rel="noopener">DStyle</a><span class="sep"> · </span><a href="https://brussels.porsche.com/fr" target="_blank" rel="noopener">Porsche Brussels</a><span class="sep"> · </span><a href="https://louvain-la-neuve.porsche.com/fr" target="_blank" rel="noopener">Porsche Louvain-la-Neuve</a><span class="sep"> · </span><a href="https://www.mclaren.com/cars/gl_en/retailers/Brussels" target="_blank" rel="noopener">McLaren Brussels</a><span class="sep"> · </span><a href="https://www.astonmartinbrussels.com" target="_blank" rel="noopener">Aston Martin Brussels</a><span class="sep"> · </span><a href="https://store55.be" target="_blank" rel="noopener">Store 55</a><span class="sep"> · </span><a href="https://www.august.be" target="_blank" rel="noopener">August Porsche Addiction</a></dd><dt>Luxembourg</dt><dd><a href="https://www.automotiveart.lu" target="_blank" rel="noopener">Automotive Art Gallery</a><span class="sep"> · </span><a href="https://www.astonmartinluxembourg.com/fr/" target="_blank" rel="noopener">Aston Martin Luxembourg</a></dd><dt>France</dt><dd><a href="https://www.galerie28.com" target="_blank" rel="noopener">Galerie 28, Reims</a><span class="sep"> · </span><a href="https://www.artaetas.com" target="_blank" rel="noopener">Artaetas, Lille</a><span class="sep"> · </span><a href="https://mypilotcollection.com" target="_blank" rel="noopener">My Pilot Collection, Paris</a></dd><dt>Dubaï</dt><dd><a href="https://7artconceptstore.com/" target="_blank" rel="noopener">Galerie 7Art</a></dd></dl>
       </div>
     </div>
   </div>
@@ -517,7 +524,7 @@ const D={
  altView:["view","vue"],
 brandSub:["Automotive art","Art automobile"],
 navGallery:["Gallery","Galerie"],navProcess:["The process","Le processus"],navCommission:["Commission","Commande"],navAbout:["About","À propos"],navContact:["Contact","Contact"],navHome:["Home","Accueil"],
-h1a:["Artwork born","L’œuvre née"],h1b:["from your passion.","de votre passion."],
+h1a:["Artwork born","Une œuvre née"],h1b:["from your passion.","de votre passion."],
 tagline:["Bespoke automotive sculpture, cast in solid resin and finished by hand.","Sculpture automobile sur mesure, coulée en résine pleine et finie à la main."],
 ctaGallery:["Enter the gallery <b>→</b>","Entrer dans la galerie <b>→</b>"],scroll:["Scroll","Défiler"],
 intro:["Each sculpture is a tribute to a car — and to the person who loves it. Cast in solid resin, shaped by hand, and <em>entirely yours</em> to define.","Chaque sculpture est un hommage à une voiture — et à celle ou celui qui l’aime. Coulée en résine pleine, façonnée à la main, et <em>entièrement à votre image</em>."],
@@ -641,12 +648,16 @@ const P=[['b710b0f75dbf416591313b478815981b','jpg','Understanding the car','A co
 
 const PR=[[['Car','Voiture'],'40 cm',['from €2,000','à partir de 2 000 €']],[['Car','Voiture'],'50 cm',['from €3,500','à partir de 3 500 €']],[['Car, one-off','Voiture, pièce unique'],'50 cm',['€8,000','8 000 €']],[['Car','Voiture'],['55 cm and more','55 cm et plus'],['from €4,000','à partir de 4 000 €']],[['Car, aluminium','Voiture, aluminium'],'40 cm',['from €4,900','à partir de 4 900 €']],[['Motorcycle','Moto'],'50 cm',['from €3,500','à partir de 3 500 €']],[['Dress','Robe'],'80 cm',['from €3,500','à partir de 3 500 €']],[['Yacht','Yacht'],'',['on request','sur demande']]];
 const OPT=[['Car — 40 cm','Voiture — 40 cm'],['Car — 50 cm','Voiture — 50 cm'],['Car — 50 cm, one-off','Voiture — 50 cm, pièce unique'],['Car — 55 cm and more','Voiture — 55 cm et plus'],['Car — aluminium, 40 cm','Voiture — aluminium, 40 cm'],['Motorcycle — 50 cm','Moto — 50 cm'],['Dress — 80 cm','Robe — 80 cm'],['Yacht','Yacht'],['Not sure yet','Je ne sais pas encore']];
-const V=[[['Belgium','Belgique'],'DStyle · Porsche Brussels · Porsche Louvain-la-Neuve · Store 55 · August Porsche Addiction'],[['Luxembourg','Luxembourg'],'Automotive Art Gallery'],[['France','France'],'Galerie 28, Reims · My Pilot Collection'],[['Dubai','Dubaï'],'Galerie 7Art']];
+const V=[[['Belgium','Belgique'],[['DStyle','https://www.dstyle.be'],['Porsche Brussels','https://brussels.porsche.com/fr'],['Porsche Louvain-la-Neuve','https://louvain-la-neuve.porsche.com/fr'],['McLaren Brussels','https://www.mclaren.com/cars/gl_en/retailers/Brussels'],['Aston Martin Brussels','https://www.astonmartinbrussels.com'],['Store 55','https://store55.be'],['August Porsche Addiction','https://www.august.be']]],
+ [['Luxembourg','Luxembourg'],[['Automotive Art Gallery','https://www.automotiveart.lu'],['Aston Martin Luxembourg','https://www.astonmartinluxembourg.com/fr/']]],
+ [['France','France'],[['Galerie 28, Reims','https://www.galerie28.com'],['Artaetas, Lille','https://www.artaetas.com'],['My Pilot Collection, Paris','https://mypilotcollection.com']]],
+ [['Dubai','Dubaï'],[['Galerie 7Art','https://7artconceptstore.com/']]]];
+const hq=v=>String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const M=[['home','navHome','9729648089ec4fa7941134cce2cb37fa','jpg'],['gallery','navGallery','1d16da93aa0944f9b3d765b04eb8bdc0','png'],['about','navAbout','50548049d98d48098695fc3099bfada8','png'],['process','navProcess','74386730c8ba4dc4ab8fcd9621f0dc34','png'],['contact','navContact','01fda23f95ff4d15b9e32a7b5606cf4a','png']];
 const x=a=>Array.isArray(a)?a[L==='fr'?1:0]:a;
 
 /* Rendus fixes (une seule fois) */
-const mq=V.flatMap(v=>v[1].split(' · ')).map(s=>`<span>${s}</span><i>●</i>`).join('');$('#marq').innerHTML=mq+mq;
+const mq=V.flatMap(v=>v[1]).map(g=>`<span>${hq(g[0])}</span><i>●</i>`).join('');$('#marq').innerHTML=mq+mq;
 $('#mpv').innerHTML=M.map((m,i)=>`<img data-k="${i}" src="${m[0]==='home'?'/hero.jpg':img(m[2],m[3],1200,1400,'fill')}" alt="">`).join('');
 
 /* ===== Rendu des textes selon la langue ===== */
@@ -665,7 +676,7 @@ const render=()=>{
   $('#steps').innerHTML=P.map((p,i)=>{const f=L==='fr';return `<article class="step rv"><div class="ph-box"><img loading="lazy" src="${img(p[0],p[1],1000,750,'fill')}" alt="${f?p[4]:p[2]}"><div class="phn">${f?p[4]:p[2]}</div></div><div class="n">${i+1}</div><h3>${f?p[4]:p[2]}</h3><p>${f?p[5]:p[3]}</p></article>`}).join('');
   $('#prices').innerHTML=PR.map(p=>`<li><span>${x(p[0])}${x(p[1])?`<small>${x(p[1])}</small>`:''}</span><b>${x(p[2])}</b></li>`).join('');
   const si=$('#fs').selectedIndex;$('#fs').innerHTML=OPT.map(o=>`<option>${x(o)}</option>`).join('');if(si>0)$('#fs').selectedIndex=si;
-  $('#venues').innerHTML=V.map(v=>`<dt>${x(v[0])}</dt><dd>${v[1]}</dd>`).join('');
+  $('#venues').innerHTML=V.map(v=>`<dt>${x(v[0])}</dt><dd>${v[1].map(g=>`<a href="${g[1]}" target="_blank" rel="noopener">${hq(g[0])}</a>`).join('<span class="sep"> · </span>')}</dd>`).join('');
   $('#mlist').innerHTML=M.map((m,i)=>`<a href="#${m[0]}" data-go="${m[0]}" data-k="${i}"><small>${i+1}</small><span style="transition-delay:${.15+i*.07}s">${t(m[1])}</span></a>`).join('');
   $$('#mlist a').forEach(a=>a.addEventListener('mouseenter',()=>$$('#mpv img').forEach(im=>im.classList.toggle('on',im.dataset.k===a.dataset.k))));
   if($('#done').style.display==='block')$('#done').style.display='none';
