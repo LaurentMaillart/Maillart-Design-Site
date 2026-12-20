@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /catalogue
+Allow: /
+
+Sitemap: https://www.laurentmaillart.com/sitemap.xml
